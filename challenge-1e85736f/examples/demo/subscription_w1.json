@@ -7,7 +7,7 @@
   "sources": [
     {"name": "crossref-w1", "path": "crossref_w1.json", "kind": "crossref"},
     {"name": "europepmc-w1", "path": "europepmc_w1.json", "kind": "europepmc"},
-    {"name": "arxiv-w1", "path": "arxiv_w1.xml", "kind": "arxiv"}
+    {"name": "arxiv-w1", "path": "arxiv_w1.txt", "kind": "arxiv"}
   ],
   "alert_rules": {"suppress": ["duplicate", "metadata_update", "out_of_window"], "merge_by": "identity"}
 }
