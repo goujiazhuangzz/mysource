@@ -37,14 +37,16 @@ python3 ../../scripts/littrack.py selftest
 
 ## 输出文件说明（每个 out_* 目录）
 
-| 文件 | 内容 |
-|-|-|
-| `normalized.jsonl` | 归一化记录：dedup_key、identity_id、来源文件与 JSON 指针 |
-| `events.jsonl` | 每身份判定：event、rule_id、reason、provenance、词面预筛分 |
-| `alerts.json` | 合并/抑制后的提醒与投递状态（alert_id 幂等键） |
-| `evidence.jsonl` | 查询、逐条判定、提醒投递的全量证据链 |
-| `state_before.json` | 本次执行前状态快照（回放本次增量的起点） |
-| `run_report.json` | 窗口、计数、错误、幂等标记 |
+引擎运行时产出 `.jsonl`（逐行 JSON）；**本提交包内的存档副本已转为同内容的 `.json` 数组**（每行一个对象 → 数组一个元素，信息无损），以符合平台提交包的文本资源类型限制。对照关系：
+
+| 存档文件（本包） | 运行时文件 | 内容 |
+|-|-|-|
+| `normalized.json` | `normalized.jsonl` | 归一化记录：dedup_key、identity_id、来源文件与 JSON 指针 |
+| `events.json` | `events.jsonl` | 每身份判定：event、rule_id、reason、provenance、词面预筛分 |
+| `evidence.json` | `evidence.jsonl` | 查询、逐条判定、提醒投递的全量证据链 |
+| `alerts.json` | `alerts.json` | 合并/抑制后的提醒与投递状态（alert_id 幂等键） |
+| `state_before.json` | `state_before.json` | 本次执行前状态快照（回放本次增量的起点） |
+| `run_report.json` | `run_report.json` | 窗口、计数、错误、幂等标记 |
 
 ## 回放方法
 
