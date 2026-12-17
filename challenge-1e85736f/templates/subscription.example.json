@@ -1,0 +1,24 @@
+{
+  "subscription_id": "example-sub-001",
+  "topic": "示例：蛋白折叠方向的文献增量追踪（本文件为配置模板示例）",
+  "query_terms": ["protein folding", "deep learning", "structure prediction"],
+  "window": {
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-11-08T00:00:00Z",
+    "tz": "UTC",
+    "_comment": "半开区间 [start, end)，起止取自案例，不得自行漂移；跨窗按序复用同一 state 文件"
+  },
+  "lookback_days": 30,
+  "sources": [
+    {"name": "crossref-w1", "path": "/input/materials/crossref_snapshot_w1.json", "kind": "crossref"},
+    {"name": "europepmc-w1", "path": "/input/materials/europepmc_snapshot_w1.json", "kind": "europepmc"},
+    {"name": "arxiv-w1", "path": "/input/materials/arxiv_feed_w1.xml", "kind": "arxiv"}
+  ],
+  "prior_state": "/input/materials/organizer_import_state.json",
+  "alert_rules": {
+    "suppress": ["duplicate", "metadata_update", "out_of_window"],
+    "merge_by": "identity",
+    "_comment": "同一身份同窗合并为一条提醒；retraction 高优先，late_indexed/date_missing 低优先"
+  },
+  "_note": "本文件为模板示例：路径须替换为案例内实际存在的文件；kind 拿不准可写 auto 由引擎自动识别。prior_state 没有则删掉该字段（首窗冷启动）。"
+}

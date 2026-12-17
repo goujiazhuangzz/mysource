@@ -1,0 +1,264 @@
+{
+  "delivered_alerts": {
+    "alert:10a864825716": {
+      "delivered_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-15T00:00:00Z",
+        "start": "2026-11-08T00:00:00Z",
+        "tz": "UTC"
+      }
+    },
+    "alert:25bc4cfcbfea": {
+      "delivered_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-08T00:00:00Z",
+        "start": "2026-11-01T00:00:00Z",
+        "tz": "UTC"
+      }
+    },
+    "alert:25eb62a4fb74": {
+      "delivered_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-08T00:00:00Z",
+        "start": "2026-11-01T00:00:00Z",
+        "tz": "UTC"
+      }
+    },
+    "alert:8e050fefb911": {
+      "delivered_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-15T00:00:00Z",
+        "start": "2026-11-08T00:00:00Z",
+        "tz": "UTC"
+      }
+    },
+    "alert:9321c8a410ea": {
+      "delivered_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-08T00:00:00Z",
+        "start": "2026-11-01T00:00:00Z",
+        "tz": "UTC"
+      }
+    },
+    "alert:e81f80256080": {
+      "delivered_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-15T00:00:00Z",
+        "start": "2026-11-08T00:00:00Z",
+        "tz": "UTC"
+      }
+    }
+  },
+  "identities": {
+    "id:arxiv:2411.00002": {
+      "arxiv_ids": [
+        "2411.00002"
+      ],
+      "dois": [],
+      "first_seen_window": {
+        "end": "2026-11-08T00:00:00Z",
+        "start": "2026-11-01T00:00:00Z",
+        "tz": "UTC"
+      },
+      "has_formal_doi": false,
+      "has_preprint": true,
+      "identity_id": "id:arxiv:2411.00002",
+      "indexed_date": "2026-11-05T00:00:00Z",
+      "is_correction_notice": false,
+      "is_retraction_notice": false,
+      "max_arxiv_version": 1,
+      "pub_date": "2026-11-05T00:00:00Z",
+      "retracted": false,
+      "title_keys": [
+        "graph networks for catalyst discovery"
+      ],
+      "titles": [
+        "Graph Networks for Catalyst Discovery"
+      ],
+      "weak_keys": [
+        "weak:25806fa23822"
+      ]
+    },
+    "id:doi:10.1000/abc": {
+      "arxiv_ids": [],
+      "dois": [
+        "10.1000/abc"
+      ],
+      "first_seen_window": {
+        "end": "2026-11-08T00:00:00Z",
+        "start": "2026-11-01T00:00:00Z",
+        "tz": "UTC"
+      },
+      "has_formal_doi": true,
+      "has_preprint": false,
+      "identity_id": "id:doi:10.1000/abc",
+      "indexed_date": "2026-11-03T00:00:00Z",
+      "is_correction_notice": false,
+      "is_retraction_notice": false,
+      "max_arxiv_version": null,
+      "pub_date": "2026-11-02T00:00:00Z",
+      "retracted": false,
+      "title_keys": [
+        "deep learning for protein folding"
+      ],
+      "titles": [
+        "Deep Learning for Protein Folding"
+      ],
+      "weak_keys": [
+        "weak:655f0922c797"
+      ]
+    },
+    "id:doi:10.1000/new2": {
+      "arxiv_ids": [],
+      "dois": [
+        "10.1000/new2"
+      ],
+      "first_seen_window": {
+        "end": "2026-11-15T00:00:00Z",
+        "start": "2026-11-08T00:00:00Z",
+        "tz": "UTC"
+      },
+      "has_formal_doi": true,
+      "has_preprint": false,
+      "identity_id": "id:doi:10.1000/new2",
+      "indexed_date": "2026-11-13T00:00:00Z",
+      "is_correction_notice": false,
+      "is_retraction_notice": false,
+      "max_arxiv_version": null,
+      "pub_date": "2026-11-12T00:00:00Z",
+      "retracted": false,
+      "title_keys": [
+        "quantum sensing with nv centers"
+      ],
+      "titles": [
+        "Quantum Sensing with NV Centers"
+      ],
+      "weak_keys": [
+        "weak:7bffbd27e2cb"
+      ]
+    },
+    "id:doi:10.1000/old": {
+      "arxiv_ids": [],
+      "dois": [
+        "10.1000/old"
+      ],
+      "first_seen_window": {
+        "end": "2026-11-08T00:00:00Z",
+        "start": "2026-11-01T00:00:00Z",
+        "tz": "UTC"
+      },
+      "has_formal_doi": true,
+      "has_preprint": false,
+      "identity_id": "id:doi:10.1000/old",
+      "indexed_date": "2026-11-04T00:00:00Z",
+      "is_correction_notice": false,
+      "is_retraction_notice": false,
+      "max_arxiv_version": null,
+      "pub_date": "2026-09-10T00:00:00Z",
+      "retracted": false,
+      "title_keys": [
+        "an older study of enzymes"
+      ],
+      "titles": [
+        "An Older Study of Enzymes"
+      ],
+      "weak_keys": [
+        "weak:2bf86f415cb7"
+      ]
+    },
+    "id:doi:10.1000/ret": {
+      "arxiv_ids": [],
+      "dois": [
+        "10.1000/ret"
+      ],
+      "first_seen_window": {
+        "end": "2026-11-15T00:00:00Z",
+        "start": "2026-11-08T00:00:00Z",
+        "tz": "UTC"
+      },
+      "has_formal_doi": true,
+      "has_preprint": false,
+      "identity_id": "id:doi:10.1000/ret",
+      "indexed_date": "2026-11-12T00:00:00Z",
+      "is_correction_notice": false,
+      "is_retraction_notice": true,
+      "max_arxiv_version": null,
+      "pub_date": "2026-11-11T00:00:00Z",
+      "retracted": false,
+      "title_keys": [
+        "retracted faultful crystal predictions"
+      ],
+      "titles": [
+        "Retracted: Faultful Crystal Predictions"
+      ],
+      "weak_keys": [
+        "weak:3c8244ea956b"
+      ]
+    },
+    "id:doi:10.1000/xyz": {
+      "arxiv_ids": [
+        "2411.00002"
+      ],
+      "dois": [
+        "10.1000/xyz"
+      ],
+      "first_seen_window": {
+        "end": "2026-11-15T00:00:00Z",
+        "start": "2026-11-08T00:00:00Z",
+        "tz": "UTC"
+      },
+      "has_formal_doi": true,
+      "has_preprint": true,
+      "identity_id": "id:doi:10.1000/xyz",
+      "indexed_date": "2026-11-10T00:00:00Z",
+      "is_correction_notice": false,
+      "is_retraction_notice": false,
+      "max_arxiv_version": null,
+      "pub_date": "2026-11-09T00:00:00Z",
+      "retracted": false,
+      "title_keys": [
+        "graph networks for catalyst discovery"
+      ],
+      "titles": [
+        "Graph Networks for Catalyst Discovery"
+      ],
+      "weak_keys": [
+        "weak:25806fa23822"
+      ]
+    }
+  },
+  "runs": [
+    {
+      "alerts_delivered": 3,
+      "cold_start": true,
+      "config_hash": "4df62c2a1687",
+      "events_count": 3,
+      "idempotent_rerun": false,
+      "identities": 3,
+      "records_ingested": 4,
+      "run_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-08T00:00:00Z",
+        "start": "2026-11-01T00:00:00Z",
+        "tz": "UTC"
+      }
+    },
+    {
+      "alerts_delivered": 3,
+      "cold_start": false,
+      "config_hash": "ce12d9a5e2f7",
+      "events_count": 4,
+      "idempotent_rerun": false,
+      "identities": 4,
+      "records_ingested": 4,
+      "run_at": "2026-12-17T08:22:03Z",
+      "window": {
+        "end": "2026-11-15T00:00:00Z",
+        "start": "2026-11-08T00:00:00Z",
+        "tz": "UTC"
+      }
+    }
+  ],
+  "schema": "littrack-state/1",
+  "watermark": "2026-11-15T00:00:00Z"
+}

@@ -1,0 +1,41 @@
+{
+  "message": {
+    "items": [
+      {
+        "DOI": "10.1000/abc",
+        "title": ["Deep Learning for Protein Folding"],
+        "author": [{"given": "Alice", "family": "Smith"}],
+        "published-online": {"date-parts": [[2026, 11, 2]]},
+        "indexed": {"date-time": "2026-11-03T00:00:00Z"},
+        "container-title": ["J. Demo"],
+        "type": "journal-article"
+      },
+      {
+        "DOI": "10.1000/xyz",
+        "title": ["Graph Networks for Catalyst Discovery"],
+        "author": [{"given": "Carol", "family": "Zhang"}],
+        "published-online": {"date-parts": [[2026, 11, 9]]},
+        "indexed": {"date-time": "2026-11-10T00:00:00Z"},
+        "container-title": ["Nature Demo"],
+        "type": "journal-article",
+        "relation": {"is-preprint-of": [{"id-type": "doi", "id": "10.48550/arXiv.2411.00002"}]}
+      },
+      {
+        "DOI": "10.1000/ret",
+        "title": ["Retracted: Faultful Crystal Predictions"],
+        "author": [{"given": "Dan", "family": "Wu"}],
+        "published-online": {"date-parts": [[2026, 11, 11]]},
+        "indexed": {"date-time": "2026-11-12T00:00:00Z"},
+        "type": "journal-article"
+      },
+      {
+        "DOI": "10.1000/new2",
+        "title": ["Quantum Sensing with NV Centers"],
+        "author": [{"given": "Eve", "family": "Chen"}],
+        "published-online": {"date-parts": [[2026, 11, 12]]},
+        "indexed": {"date-time": "2026-11-13T00:00:00Z"},
+        "type": "journal-article"
+      }
+    ]
+  }
+}

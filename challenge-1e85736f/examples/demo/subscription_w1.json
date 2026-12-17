@@ -1,0 +1,13 @@
+{
+  "subscription_id": "demo-sub",
+  "topic": "示例追踪演示（合成数据，非正式案例）",
+  "query_terms": ["protein", "catalyst", "quantum"],
+  "window": {"start": "2026-11-01T00:00:00Z", "end": "2026-11-08T00:00:00Z", "tz": "UTC"},
+  "lookback_days": 30,
+  "sources": [
+    {"name": "crossref-w1", "path": "crossref_w1.json", "kind": "crossref"},
+    {"name": "europepmc-w1", "path": "europepmc_w1.json", "kind": "europepmc"},
+    {"name": "arxiv-w1", "path": "arxiv_w1.xml", "kind": "arxiv"}
+  ],
+  "alert_rules": {"suppress": ["duplicate", "metadata_update", "out_of_window"], "merge_by": "identity"}
+}

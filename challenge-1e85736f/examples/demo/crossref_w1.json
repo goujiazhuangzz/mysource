@@ -1,0 +1,24 @@
+{
+  "message": {
+    "items": [
+      {
+        "DOI": "10.1000/abc",
+        "title": ["Deep Learning for Protein Folding"],
+        "author": [{"given": "Alice", "family": "Smith"}],
+        "published-online": {"date-parts": [[2026, 11, 2]]},
+        "indexed": {"date-time": "2026-11-03T00:00:00Z"},
+        "container-title": ["J. Demo"],
+        "type": "journal-article"
+      },
+      {
+        "DOI": "10.1000/old",
+        "title": ["An Older Study of Enzymes"],
+        "author": [{"given": "Bob", "family": "Lee"}],
+        "published-print": {"date-parts": [[2026, 9, 10]]},
+        "indexed": {"date-time": "2026-11-04T00:00:00Z"},
+        "container-title": ["J. Demo"],
+        "type": "journal-article"
+      }
+    ]
+  }
+}

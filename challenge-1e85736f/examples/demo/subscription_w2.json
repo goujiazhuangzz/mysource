@@ -1,0 +1,11 @@
+{
+  "subscription_id": "demo-sub",
+  "topic": "示例追踪演示（合成数据，非正式案例）",
+  "query_terms": ["protein", "catalyst", "quantum"],
+  "window": {"start": "2026-11-08T00:00:00Z", "end": "2026-11-15T00:00:00Z", "tz": "UTC"},
+  "lookback_days": 30,
+  "sources": [
+    {"name": "crossref-w2", "path": "crossref_w2.json", "kind": "crossref"}
+  ],
+  "alert_rules": {"suppress": ["duplicate", "metadata_update", "out_of_window"], "merge_by": "identity"}
+}

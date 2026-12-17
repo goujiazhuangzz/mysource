@@ -1,0 +1,32 @@
+{
+  "engine_version": "1.0.0",
+  "errors": [],
+  "event_counts": {
+    "duplicate": 1,
+    "new": 1,
+    "retraction": 1,
+    "version_update": 1
+  },
+  "idempotent_rerun": false,
+  "notes": "首次执行本窗口",
+  "run": {
+    "alerts_delivered": 3,
+    "cold_start": false,
+    "config_hash": "ce12d9a5e2f7",
+    "events_count": 4,
+    "idempotent_rerun": false,
+    "identities": 4,
+    "records_ingested": 4,
+    "run_at": "2026-12-17T08:22:03Z",
+    "window": {
+      "end": "2026-11-15T00:00:00Z",
+      "start": "2026-11-08T00:00:00Z",
+      "tz": "UTC"
+    }
+  },
+  "window": {
+    "end": "2026-11-15T00:00:00Z",
+    "start": "2026-11-08T00:00:00Z",
+    "tz": "UTC"
+  }
+}

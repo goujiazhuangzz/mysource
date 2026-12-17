@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <entry>
+    <id>http://arxiv.org/abs/2411.00002v1</id>
+    <title>Graph Networks for Catalyst Discovery</title>
+    <summary>example preprint</summary>
+    <author><name>Carol Zhang</name></author>
+    <published>2026-11-05T00:00:00Z</published>
+    <updated>2026-11-05T00:00:00Z</updated>
+  </entry>
+</feed>

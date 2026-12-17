@@ -1,0 +1,66 @@
+[
+  {
+    "alert_id": "alert:9321c8a410ea",
+    "arxiv_ids": [
+      "2411.00002"
+    ],
+    "delivery": "delivered",
+    "dois": [],
+    "events": [
+      "new"
+    ],
+    "identity_id": "id:arxiv:2411.00002",
+    "priority": "normal",
+    "titles": [
+      "Graph Networks for Catalyst Discovery"
+    ],
+    "window": {
+      "end": "2026-11-08T00:00:00Z",
+      "start": "2026-11-01T00:00:00Z",
+      "tz": "UTC"
+    }
+  },
+  {
+    "alert_id": "alert:25bc4cfcbfea",
+    "arxiv_ids": [],
+    "delivery": "delivered",
+    "dois": [
+      "10.1000/abc"
+    ],
+    "events": [
+      "new"
+    ],
+    "identity_id": "id:doi:10.1000/abc",
+    "priority": "normal",
+    "titles": [
+      "Deep Learning for Protein Folding",
+      "Deep learning for protein folding."
+    ],
+    "window": {
+      "end": "2026-11-08T00:00:00Z",
+      "start": "2026-11-01T00:00:00Z",
+      "tz": "UTC"
+    }
+  },
+  {
+    "alert_id": "alert:25eb62a4fb74",
+    "arxiv_ids": [],
+    "delivery": "delivered",
+    "dois": [
+      "10.1000/old"
+    ],
+    "events": [
+      "late_indexed"
+    ],
+    "identity_id": "id:doi:10.1000/old",
+    "priority": "low",
+    "titles": [
+      "An Older Study of Enzymes"
+    ],
+    "window": {
+      "end": "2026-11-08T00:00:00Z",
+      "start": "2026-11-01T00:00:00Z",
+      "tz": "UTC"
+    }
+  }
+]
